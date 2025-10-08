@@ -1,0 +1,10 @@
+.test-section {
+  margin: 30rpx 0;
+}
+
+.test-btn {
+  background: #1890ff;
+  color: white;
+  border-radius: 10rpx;
+  width: 100%;
+}

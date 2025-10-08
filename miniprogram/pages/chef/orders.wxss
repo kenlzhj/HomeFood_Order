@@ -1,0 +1,336 @@
+/* 添加烹饪指南相关样式 */
+
+/* 烹饪指南按钮 */
+.guide-btn {
+  background: #722ed1;
+  color: white;
+  border-radius: 20rpx;
+  padding: 0 20rpx;
+  height: 50rpx;
+  line-height: 50rpx;
+  font-size: 22rpx;
+  margin-left: 10rpx;
+}
+
+/* 烹饪指南弹窗 */
+.cooking-guide-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-mask {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  position: relative;
+  width: 90%;
+  height: 80%;
+  background: white;
+  border-radius: 20rpx;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.modal-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.close-btn {
+  font-size: 36rpx;
+  color: #999;
+  padding: 10rpx;
+}
+
+.modal-body {
+  flex: 1;
+  padding: 0 30rpx;
+}
+
+.modal-footer {
+  display: flex;
+  padding: 30rpx;
+  border-top: 1rpx solid #f0f0f0;
+  gap: 20rpx;
+}
+
+.print-btn {
+  flex: 1;
+  background: #1890ff;
+  color: white;
+  border-radius: 10rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+}
+
+.start-cook-btn {
+  flex: 1;
+  background: #52c41a;
+  color: white;
+  border-radius: 10rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+}
+
+/* 指南内容样式 */
+.guide-section {
+  margin-bottom: 40rpx;
+}
+
+.section-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 20rpx;
+  padding-left: 15rpx;
+  border-left: 6rpx solid #07c160;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 15rpx;
+  background: #f8f8f8;
+  padding: 20rpx;
+  border-radius: 10rpx;
+}
+
+.info-label {
+  font-size: 24rpx;
+  color: #666;
+  text-align: right;
+}
+
+.info-value {
+  font-size: 24rpx;
+  color: #333;
+  font-weight: 500;
+}
+
+.materials-list {
+  background: #f8f8f8;
+  padding: 20rpx;
+  border-radius: 10rpx;
+}
+
+.material-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12rpx 0;
+  border-bottom: 1rpx solid #e8e8e8;
+}
+
+.material-item:last-child {
+  border-bottom: none;
+}
+
+.material-name {
+  font-size: 26rpx;
+  color: #333;
+}
+
+.material-amount {
+  font-size: 26rpx;
+  color: #07c160;
+  font-weight: bold;
+}
+
+.cooking-plan {
+  background: #f8f8f8;
+  padding: 20rpx;
+  border-radius: 10rpx;
+}
+
+.plan-step {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #e8e8e8;
+}
+
+.plan-step:last-child {
+  border-bottom: none;
+}
+
+.step-number {
+  width: 60rpx;
+  height: 60rpx;
+  background: #07c160;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 60rpx;
+  font-size: 24rpx;
+  margin-right: 20rpx;
+}
+
+.step-info {
+  flex: 1;
+}
+
+.step-action {
+  font-size: 26rpx;
+  color: #333;
+  display: block;
+  margin-bottom: 5rpx;
+}
+
+.step-time {
+  font-size: 22rpx;
+  color: #666;
+  display: block;
+}
+
+.step-priority {
+  font-size: 22rpx;
+  padding: 8rpx 16rpx;
+  border-radius: 15rpx;
+}
+
+.step-priority.高 {
+  background: #fff2f0;
+  color: #cf1322;
+}
+
+.step-priority.中 {
+  background: #fff7e6;
+  color: #fa8c16;
+}
+
+/* 菜品指南样式 */
+.dishes-guide {
+  display: flex;
+  flex-direction: column;
+  gap: 30rpx;
+}
+
+.dish-guide {
+  background: #f8f8f8;
+  padding: 25rpx;
+  border-radius: 15rpx;
+  border-left: 6rpx solid #1890ff;
+}
+
+.dish-guide-header {
+  margin-bottom: 20rpx;
+}
+
+.dish-guide-name {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.dish-guide-meta {
+  font-size: 22rpx;
+  color: #666;
+  display: block;
+}
+
+.ingredients {
+  margin-bottom: 20rpx;
+}
+
+.ingredients-title {
+  font-size: 24rpx;
+  color: #333;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.ingredients-list {
+  font-size: 22rpx;
+  color: #666;
+  display: block;
+}
+
+.cooking-steps {
+  margin-bottom: 20rpx;
+}
+
+.steps-title {
+  font-size: 24rpx;
+  color: #333;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 15rpx;
+}
+
+.step-item {
+  display: flex;
+  margin-bottom: 15rpx;
+  align-items: flex-start;
+}
+
+.step-item:last-child {
+  margin-bottom: 0;
+}
+
+.step-item .step-number {
+  width: 40rpx;
+  height: 40rpx;
+  background: #1890ff;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40rpx;
+  font-size: 20rpx;
+  margin-right: 15rpx;
+  margin-top: 5rpx;
+  flex-shrink: 0;
+}
+
+.step-text {
+  flex: 1;
+  font-size: 22rpx;
+  color: #333;
+  line-height: 1.5;
+}
+
+.cooking-tips {
+  background: #f6ffed;
+  padding: 20rpx;
+  border-radius: 10rpx;
+  border: 1rpx solid #b7eb8f;
+}
+
+.tips-title {
+  font-size: 22rpx;
+  color: #389e0d;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.tips-content {
+  font-size: 22rpx;
+  color: #389e0d;
+  display: block;
+  line-height: 1.4;
+}

@@ -1,0 +1,9 @@
+<!-- pages/index/index.wxml -->
+<view style="padding: 40rpx; text-align: center;">
+  <text style="font-size: 48rpx; color: #333; display: block; margin-bottom: 30rpx;">家庭点餐小程序</text>
+  <text style="font-size: 32rpx; color: #07c160; display: block; margin-bottom: 50rpx;">{{message}}</text>
+  
+  <button type="primary" bindtap="testTap" style="margin-bottom: 30rpx;">测试按钮</button>
+  
+  <text style="font-size: 24rpx; color: #666; display: block;">如果看到这个页面，说明基础功能正常</text>
+</view>

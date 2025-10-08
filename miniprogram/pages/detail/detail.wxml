@@ -1,0 +1,44 @@
+<view class="container">
+  <image class="detail-image" src="{{dish.image}}" mode="widthFix"></image>
+  
+  <view class="dish-info">
+    <text class="dish-name">{{dish.name}}</text>
+    <text class="dish-price">￥{{dish.price}}</text>
+    <text class="dish-desc">{{dish.description}}</text>
+  </view>
+
+  <view class="section">
+    <text class="section-title">原材料</text>
+    <view class="tag-list">
+      <text class="tag" wx:for="{{dish.material}}" wx:key="*this">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <text class="section-title">烹饪方式</text>
+    <text class="cooking-method">{{dish.cookingMethod}}</text>
+  </view>
+
+  <view class="section">
+    <text class="section-title">口味选择</text>
+    <view class="flavor-options">
+      <text class="flavor-option {{selectedFlavor === '蒜蓉' ? 'active' : ''}}" 
+             bindtap="selectFlavor" data-flavor="蒜蓉">蒜蓉</text>
+      <text class="flavor-option {{selectedFlavor === '清蒸' ? 'active' : ''}}" 
+             bindtap="selectFlavor" data-flavor="清蒸">清蒸</text>
+      <text class="flavor-option {{selectedFlavor === '微辣' ? 'active' : ''}}" 
+             bindtap="selectFlavor" data-flavor="微辣">微辣</text>
+    </view>
+  </view>
+
+  <view class="quantity-section">
+    <text class="quantity-label">数量</text>
+    <view class="quantity-controls">
+      <button class="quantity-btn" bindtap="decreaseQuantity">-</button>
+      <text class="quantity">{{quantity}}</text>
+      <button class="quantity-btn" bindtap="increaseQuantity">+</button>
+    </view>
+  </view>
+
+  <button class="add-btn" bindtap="addToCart">加入菜单</button>
+</view>

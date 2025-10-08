@@ -1,0 +1,139 @@
+.container {
+  padding-bottom: 120rpx;
+}
+
+.detail-image {
+  width: 100%;
+  height: 400rpx;
+}
+
+.dish-info {
+  padding: 30rpx;
+  background: white;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.dish-name {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 10rpx;
+}
+
+.dish-price {
+  font-size: 32rpx;
+  color: #e54847;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 10rpx;
+}
+
+.dish-desc {
+  font-size: 28rpx;
+  color: #666;
+  display: block;
+}
+
+.section {
+  padding: 30rpx;
+  background: white;
+  margin-top: 20rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 20rpx;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15rpx;
+}
+
+.tag {
+  background: #f0f0f0;
+  padding: 10rpx 20rpx;
+  border-radius: 30rpx;
+  font-size: 26rpx;
+  color: #666;
+}
+
+.cooking-method {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.flavor-options {
+  display: flex;
+  gap: 20rpx;
+}
+
+.flavor-option {
+  flex: 1;
+  text-align: center;
+  padding: 20rpx;
+  border: 2rpx solid #e0e0e0;
+  border-radius: 10rpx;
+  font-size: 28rpx;
+}
+
+.flavor-option.active {
+  border-color: #07c160;
+  background: #f0fff0;
+  color: #07c160;
+}
+
+.quantity-section {
+  padding: 30rpx;
+  background: white;
+  margin-top: 20rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quantity-label {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+}
+
+.quantity-btn {
+  width: 60rpx;
+  height: 60rpx;
+  line-height: 60rpx;
+  text-align: center;
+  border: 2rpx solid #e0e0e0;
+  background: white;
+  border-radius: 50%;
+}
+
+.quantity {
+  font-size: 32rpx;
+  font-weight: bold;
+  min-width: 80rpx;
+  text-align: center;
+}
+
+.add-btn {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #07c160;
+  color: white;
+  border-radius: 0;
+  height: 100rpx;
+  line-height: 100rpx;
+}

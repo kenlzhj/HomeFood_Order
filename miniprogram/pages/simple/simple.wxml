@@ -1,0 +1,7 @@
+<!-- pages/simple/simple.wxml -->
+<view class="container">
+  <text class="title">简单测试页面</text>
+  <text class="message">{{message}}</text>
+  <button class="test-btn" bindtap="tapButton">点击测试</button>
+  <text class="result">如果这个页面能正常显示和点击，说明基础功能正常</text>
+</view>

@@ -1,0 +1,20 @@
+<view class="container">
+  <view class="header">
+    <text class="title">系统测试</text>
+  </view>
+  
+  <view class="status-section">
+    <text class="section-title">云开发状态</text>
+    <text class="status-text">{{cloudStatus}}</text>
+  </view>
+  
+  <view class="action-buttons">
+    <button class="test-btn" bindtap="testCloudFunction">测试云函数</button>
+    <button class="log-btn" bindtap="viewCloudLogs">查看云日志</button>
+  </view>
+  
+  <view class="result-section" wx:if="{{testResult}}">
+    <text class="section-title">测试结果</text>
+    <text class="result-text">{{testResult}}</text>
+  </view>
+</view>

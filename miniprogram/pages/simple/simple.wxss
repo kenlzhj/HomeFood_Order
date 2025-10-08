@@ -1,0 +1,34 @@
+/* pages/simple/simple.wxss */
+.container {
+  padding: 40rpx;
+  text-align: center;
+}
+
+.title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 40rpx;
+}
+
+.message {
+  font-size: 36rpx;
+  color: #07c160;
+  display: block;
+  margin-bottom: 40rpx;
+}
+
+.test-btn {
+  background: #1890ff;
+  color: white;
+  border-radius: 10rpx;
+  margin-bottom: 40rpx;
+  padding: 20rpx 40rpx;
+}
+
+.result {
+  font-size: 28rpx;
+  color: #666;
+  display: block;
+}

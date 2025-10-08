@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="success-icon">✓</view>
+  <text class="success-title">下单成功！</text>
+  <text class="success-desc">厨师已收到您的订单</text>
+  
+  <view class="order-info">
+    <text class="info-item">订单号: {{orderId}}</text>
+    <text class="info-item">下单时间: {{orderInfo.time}}</text>
+    <text class="info-item">{{orderInfo.message}}</text>
+  </view>
+
+  <view class="action-buttons">
+    <button class="back-btn" bindtap="backToHome">返回首页</button>
+    <button class="view-btn" bindtap="viewOrders">查看订单</button>
+  </view>
+</view>

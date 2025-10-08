@@ -1,0 +1,51 @@
+.container {
+  padding: 30rpx;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+
+.title {
+  font-size: 36rpx;
+  font-weight: bold;
+}
+
+.test-btn {
+  background: #07c160;
+  color: white;
+  margin: 20rpx 0;
+  width: 100%;
+}
+
+.result {
+  background: #f5f5f5;
+  padding: 20rpx;
+  border-radius: 10rpx;
+  margin: 20rpx 0;
+}
+
+.result-title {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 10rpx;
+}
+
+.data-section {
+  margin: 30rpx 0;
+}
+
+.section-title {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 15rpx;
+}
+
+.dish-item, .order-item {
+  background: white;
+  padding: 15rpx;
+  margin: 10rpx 0;
+  border-radius: 8rpx;
+  border-left: 4rpx solid #07c160;
+}

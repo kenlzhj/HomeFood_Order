@@ -1,0 +1,46 @@
+<view class="container">
+  <view class="header">
+    <text class="title">我的菜单</text>
+    <text class="subtitle">确认您的点餐选择</text>
+  </view>
+  
+  <view class="cart-items" wx:if="{{cartItems.length > 0}}">
+    <view class="cart-item" wx:for="{{cartItems}}" wx:key="index" wx:for-index="index">
+      <image class="item-image" src="{{item.image}}" mode="aspectFill"></image>
+      <view class="item-info">
+        <text class="item-name">{{item.name}}</text>
+        <text class="item-flavor">口味: {{item.flavor}}</text>
+        <text class="item-cooking">烹饪: {{item.cookingMethod}}</text>
+        <text class="item-material">原料: {{item.material.join('、')}}</text>
+      </view>
+      <view class="item-controls">
+        <text class="item-price">￥{{item.price * item.quantity}}</text>
+        <view class="quantity-controls">
+          <button class="qty-btn" bindtap="decreaseItem" data-index="{{index}}">-</button>
+          <text class="quantity">{{item.quantity}}</text>
+          <button class="qty-btn" bindtap="increaseItem" data-index="{{index}}">+</button>
+        </view>
+      </view>
+    </view>
+  </view>
+  
+  <view class="empty-cart" wx:else>
+    <image class="empty-image" src="/images/empty-cart.png"></image>
+    <text class="empty-text">菜单为空</text>
+    <text class="empty-desc">快去选择喜欢的菜品吧！</text>
+    <button class="shopping-btn" bindtap="continueShopping">去选菜</button>
+  </view>
+
+  <!-- 测试按钮 -->
+  <view class="test-section" wx:if="{{cartItems.length > 0}}">
+    <button class="test-btn" bindtap="testOrderFunction">测试订单提交</button>
+  </view>
+  
+  <view class="cart-footer" wx:if="{{cartItems.length > 0}}">
+    <view class="total-info">
+      <text class="total-amount">总计: ￥{{totalAmount}}</text>
+      <text class="total-quantity">共{{totalQuantity}}道菜</text>
+    </view>
+    <button class="submit-btn" bindtap="submitOrder">提交订单</button>
+  </view>
+</view>
